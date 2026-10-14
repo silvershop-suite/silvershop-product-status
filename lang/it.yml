@@ -1,0 +1,10 @@
+it:
+  SilverShop\ProductStatus\Extension\ProductStatusExtension:
+    MadeToOrder: 'Prodotto su ordinazione'
+    LeadTime: 'Tempi di consegna'
+    ExpectedDate: 'Data di disponibilità prevista'
+    AvailabilityTab: 'Disponibilità'
+    BadgeLabel: 'Su ordinazione'
+    MadeToOrderDesc: 'Seleziona quando questo prodotto è realizzato su ordinazione. Resta ordinabile (nessun blocco di magazzino); i tempi di consegna sotto vengono mostrati come badge e riportati sull''ordine.'
+    LeadTimeDesc: 'Tempi di consegna per il cliente, es. "spedito in 2-3 settimane". Mostrato sulla scheda prodotto e sulla pagina prodotto, e fissato sulla riga d''ordine così il produttore vede ciò che è stato promesso.'
+    ExpectedDateDesc: 'Data di disponibilità prevista, facoltativa. Lascia vuoto per tempi di consegna solo testuali.'

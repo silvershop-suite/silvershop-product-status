@@ -1,0 +1,10 @@
+es:
+  SilverShop\ProductStatus\Extension\ProductStatusExtension:
+    MadeToOrder: 'Fabricado bajo pedido'
+    LeadTime: 'Plazo de entrega'
+    ExpectedDate: 'Fecha prevista de disponibilidad'
+    AvailabilityTab: 'Disponibilidad'
+    BadgeLabel: 'Bajo pedido'
+    MadeToOrderDesc: 'Marca cuando este producto se fabrica bajo pedido. Sigue siendo comprable (sin bloqueo de stock); el plazo de entrega de abajo se muestra como etiqueta y se traslada al pedido.'
+    LeadTimeDesc: 'Plazo de entrega para el cliente, p. ej. "se envía en 2-3 semanas". Se muestra en la tarjeta de producto y en la página de producto, y se fija en la línea de pedido para que el fabricante vea lo prometido.'
+    ExpectedDateDesc: 'Fecha prevista de disponibilidad, opcional. Déjala vacía para un plazo solo de texto.'

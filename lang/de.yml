@@ -1,0 +1,10 @@
+de:
+  SilverShop\ProductStatus\Extension\ProductStatusExtension:
+    MadeToOrder: 'Auf Bestellung gefertigt'
+    LeadTime: 'Lieferzeit'
+    ExpectedDate: 'Voraussichtliches Verfügbarkeitsdatum'
+    AvailabilityTab: 'Verfügbarkeit'
+    BadgeLabel: 'Auf Bestellung'
+    MadeToOrderDesc: 'Aktivieren, wenn dieses Produkt auf Bestellung gefertigt wird. Es bleibt bestellbar (keine Bestandssperre); die Lieferzeit unten wird als Badge angezeigt und in die Bestellung übernommen.'
+    LeadTimeDesc: 'Kundenseitige Lieferzeit, z. B. "Lieferzeit 2-3 Wochen". Wird auf der Produktkarte und der Produktseite angezeigt und auf der Bestellposition gespeichert, damit der Hersteller sieht, was zugesagt wurde.'
+    ExpectedDateDesc: 'Optionales voraussichtliches Verfügbarkeitsdatum. Leer lassen für eine reine Textangabe der Lieferzeit.'

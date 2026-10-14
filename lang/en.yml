@@ -1,0 +1,10 @@
+en:
+  SilverShop\ProductStatus\Extension\ProductStatusExtension:
+    MadeToOrder: 'Made to order'
+    LeadTime: 'Lead time'
+    ExpectedDate: 'Expected availability date'
+    AvailabilityTab: 'Availability'
+    BadgeLabel: 'Made to order'
+    MadeToOrderDesc: 'Tick when this product is produced on demand. It stays orderable (no stock veto); the lead time below is shown as a badge and carried onto the order.'
+    LeadTimeDesc: 'Customer-facing lead time, e.g. "ships in 2-3 weeks". Shown on the product card and PDP, and snapshotted onto the order line so the maker sees what was promised.'
+    ExpectedDateDesc: 'Optional expected availability date. Leave empty for a text-only lead time.'

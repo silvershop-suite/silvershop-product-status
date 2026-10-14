@@ -1,0 +1,32 @@
+---
+Name: silvershop-product-status
+After:
+  - '#silvershop'
+---
+# Made-to-order / lead-time status. The editable fields + the CMS "Availability" tab live on Product;
+# a Variation delegates to its parent product (v1 is product-level — per-variation statuses are v2).
+# The order line carries an immutable snapshot of the status at placement, so the maker/packer always
+# sees what the customer was promised even if the product's lead-time changes later.
+#
+# v1 is display + carry-to-order only: it AUGMENTS core+stock availability and never vetoes a purchase
+# (made-to-order is "orderable with delay"). The canPurchase gate + the editable ProductStatus list are v2.
+SilverShop\Page\Product:
+  extensions:
+    - SilverShop\ProductStatus\Extension\ProductStatusExtension
+
+SilverShop\Model\Variation\Variation:
+  extensions:
+    - SilverShop\ProductStatus\Extension\VariationStatusExtension
+
+# The snapshot lives on the base OrderItem table (SilverShop_OrderItem), so both Product and Variation
+# order lines inherit it. Written once in onPlacement(), mirroring core's ProductVersion / UnitPrice freeze.
+SilverShop\Model\OrderItem:
+  extensions:
+    - SilverShop\ProductStatus\Extension\OrderItemStatusExtension
+
+SilverShop\ProductStatus\Extension\ProductStatusExtension:
+  # Badge colour (token or hex) handed to the theme as the merchant override for `.badge--status`.
+  made_to_order_colour: '#8a5a2b'
+  # Fallback lead-time shown when a product is made-to-order but no per-product lead-time text is set.
+  # Empty = show the label only (no "ships in ..." sentence).
+  made_to_order_default_lead_time: ''

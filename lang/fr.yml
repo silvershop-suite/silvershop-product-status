@@ -1,0 +1,10 @@
+fr:
+  SilverShop\ProductStatus\Extension\ProductStatusExtension:
+    MadeToOrder: 'Fabriqué à la commande'
+    LeadTime: 'Délai de livraison'
+    ExpectedDate: 'Date de disponibilité prévue'
+    AvailabilityTab: 'Disponibilité'
+    BadgeLabel: 'Sur commande'
+    MadeToOrderDesc: 'Cochez lorsque ce produit est fabriqué à la demande. Il reste commandable (aucun blocage de stock) ; le délai ci-dessous est affiché sous forme de badge et reporté sur la commande.'
+    LeadTimeDesc: 'Délai affiché au client, par ex. « expédié sous 2-3 semaines ». Affiché sur la fiche produit et la page produit, et figé sur la ligne de commande pour que le fabricant voie ce qui a été promis.'
+    ExpectedDateDesc: 'Date de disponibilité prévue, facultative. Laissez vide pour un délai en texte uniquement.'

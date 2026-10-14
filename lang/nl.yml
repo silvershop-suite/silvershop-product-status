@@ -1,0 +1,10 @@
+nl:
+  SilverShop\ProductStatus\Extension\ProductStatusExtension:
+    MadeToOrder: 'Op bestelling gemaakt'
+    LeadTime: 'Levertijd'
+    ExpectedDate: 'Verwachte beschikbaarheidsdatum'
+    AvailabilityTab: 'Beschikbaarheid'
+    BadgeLabel: 'Op bestelling'
+    MadeToOrderDesc: 'Vink aan wanneer dit product op bestelling wordt gemaakt. Het blijft bestelbaar (geen voorraadblokkade); de levertijd hieronder wordt als label getoond en meegenomen naar de bestelling.'
+    LeadTimeDesc: 'Levertijd voor de klant, bijv. "levertijd 2-3 weken". Wordt getoond op de productkaart en productpagina, en vastgelegd op de orderregel zodat de maker ziet wat is beloofd.'
+    ExpectedDateDesc: 'Optionele verwachte beschikbaarheidsdatum. Laat leeg voor een levertijd met alleen tekst.'
