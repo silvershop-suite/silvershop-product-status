@@ -24,6 +24,7 @@ class ProductStatusExtensionTest extends SapphireTest
     {
         $product = Product::create();
         $product->Title = $madeToOrder ? 'Made-to-order product' : 'In-stock product';
+        $product->BasePrice = 19.95;
         $product->MadeToOrder = $madeToOrder;
         $product->LeadTime = $leadTime;
         $product->write();
