@@ -31,14 +31,14 @@ made-to-order is "orderable with delay". The editable status list, the `canPurch
 - silvershop/core ^6
 
 Everything else is a **suggestion** — the module is fully functional core-only (CMS fields + accessors + order
-snapshot). The storefront badge surfaces come with **silvershop/storefront**; **silvershop/order-admin** and
-**silvershop/order-confirmation** surface the snapshotted lead time to the maker and the customer;
+snapshot). The storefront badge surfaces come with **silvershop-suite/storefront**; **silvershop-suite/order-admin** and
+**silvershop-suite/order-confirmation** surface the snapshotted lead time to the maker and the customer;
 **tractorcow/silverstripe-fluent** localises the lead-time text per locale.
 
 ## Installation
 
 ```bash
-composer require silvershop/product-status
+composer require silvershop-suite/product-status
 ```
 
 Then run `dev/build?flush=all`.
@@ -85,7 +85,7 @@ Example — a lead-time line in a template:
 ## Notifications seam (v2)
 
 This module **drives** a notify gate; it does not send. `getProductStatusNotify()` returns `null` / `BackInStock` /
-`Launch` so silvershop/stock-alerts (and the future notifications layer) can later decide *whether* and *what*
+`Launch` so silvershop-suite/stock-alerts (and the future notifications layer) can later decide *whether* and *what*
 notify-me control to offer, instead of their blunter `!canPurchase()` check. v1 made-to-order stays orderable and
 carries no notify, so the accessor returns `null` today — the contract exists for v2 to fill, with no duplicated
 subscription/send machinery here.

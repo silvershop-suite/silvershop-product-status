@@ -1,5 +1,5 @@
 {
-    "name": "silvershop/product-status",
+    "name": "silvershop-suite/product-status",
     "description": "Made-to-order and lead-time product availability for SilverShop: mark a product \"made to order\", give it a customer-facing lead time (\"ships in 2-3 weeks\"), show it as a badge on the product card and PDP, and snapshot it onto the order line so the maker/packer sees what the customer was promised.",
     "type": "silverstripe-vendormodule",
     "keywords": [
@@ -35,10 +35,10 @@
     },
     "suggest": {
         "silvershop/stock": "Coordinates with stock-driven availability (status augments, never replaces, the stock veto); made-to-order items are typically left untracked by stock so they stay orderable.",
-        "silvershop/stock-alerts": "Reads the getProductStatusNotify() gate (v2) to decide whether/what notify-me control to offer; product-status drives the gate, stock-alerts sends.",
-        "silvershop/order-admin": "The maker/packer order view where the snapshotted lead-time surfaces on each made-to-order line.",
-        "silvershop/storefront": "Ships the PDP buy-box / product-card badge + lead-time surfaces the module lights up.",
-        "silvershop/order-confirmation": "The post-payment confirmation (What's next) where the per-line lead-time is shown to the customer.",
+        "silvershop-suite/stock-alerts": "Reads the getProductStatusNotify() gate (v2) to decide whether/what notify-me control to offer; product-status drives the gate, stock-alerts sends.",
+        "silvershop-suite/order-admin": "The maker/packer order view where the snapshotted lead-time surfaces on each made-to-order line.",
+        "silvershop-suite/storefront": "Ships the PDP buy-box / product-card badge + lead-time surfaces the module lights up.",
+        "silvershop-suite/order-confirmation": "The post-payment confirmation (What's next) where the per-line lead-time is shown to the customer.",
         "tractorcow/silverstripe-fluent": "Localises the per-product lead-time text per locale."
     },
     "scripts": {
