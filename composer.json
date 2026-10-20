@@ -29,11 +29,13 @@
     },
     "require-dev": {
         "cambis/silverstan": "^2.1",
+        "silvershop-suite/api": "^1.0",
         "silverstripe/recipe-testing": "^4",
         "silverstripe/sqlite3": "^4",
         "squizlabs/php_codesniffer": "^3.0"
     },
     "suggest": {
+        "silvershop-suite/api": "Exposes the made-to-order / lead-time status over the REST api/v1 product payload and, with silvershop-suite/api-graphql, over GraphQL (Product.status).",
         "silvershop/stock": "Coordinates with stock-driven availability (status augments, never replaces, the stock veto); made-to-order items are typically left untracked by stock so they stay orderable.",
         "silvershop-suite/stock-alerts": "Reads the getProductStatusNotify() gate (v2) to decide whether/what notify-me control to offer; product-status drives the gate, stock-alerts sends.",
         "silvershop-suite/order-admin": "The maker/packer order view where the snapshotted lead-time surfaces on each made-to-order line.",

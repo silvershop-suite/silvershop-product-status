@@ -1,0 +1,22 @@
+# Re-opens the shared Product type (declared in silvershop-suite/api-graphql's _graphql/types.yml) to add the
+# `status` field, and defines the nested ProductStatus type. Field names mirror SilverShop\ProductStatus\Enrichment\
+# ProductStatusEnrichment ($data['status']) key-for-key, so GraphQL's default array field-resolver maps the REST
+# serializer's output with no PHP. silverstripe/graphql merges the field into the single Product type
+# (Type::mergeWith). Only read when the overlay is installed (see _config/graphql.yml guard).
+
+# Adds Product.status — rides SilverShop\ProductStatus\Enrichment\ProductStatusEnrichment (null unless made-to-order)
+Product:
+  fields:
+    status: ProductStatus
+
+# The made-to-order / lead-time badge (SilverShop\ProductStatus\Extension\ProductStatusExtension): `code` is the badge
+# slug, `colour` a token or hex for the theme, `leadTime` the customer-facing sentence, `expectedDate` an ISO date (or
+# null) and `behaviour` the 3-way availability code (OrderableNow | OrderableWithDelay | NotYetOrderable). All nullable.
+ProductStatus:
+  fields:
+    code: String
+    label: String
+    colour: String
+    leadTime: String
+    expectedDate: String
+    behaviour: String

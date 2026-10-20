@@ -1,0 +1,11 @@
+---
+Name: silvershop-product-status-api
+Only:
+  moduleexists: 'silvershop-suite/api'
+---
+# Registers this module's status enricher onto the REST base's ProductSerializer — only when silvershop-suite/api is
+# installed, so product-status stays standalone. Adds a `status` object (made-to-order badge + lead time + behaviour)
+# to the serialised product; the GraphQL Product.status field rides the same output (see _graphql/).
+SilverShop\Api\Serializer\ProductSerializer:
+  extensions:
+    - SilverShop\ProductStatus\Enrichment\ProductStatusEnrichment

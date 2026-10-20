@@ -1,0 +1,14 @@
+---
+Name: silvershop-product-status-graphql
+Only:
+  moduleexists: 'silvershop-suite/api-graphql'
+After:
+  - '#graphql-schema-default'
+---
+# Registers this module's _graphql/ type fragment into the default schema — only when the GraphQL overlay is
+# installed, so product-status stays standalone. Adds Product.status, which rides the REST ProductStatusEnrichment.
+SilverStripe\GraphQL\Schema\Schema:
+  schemas:
+    default:
+      src:
+        silvershop-product-status: 'silvershop-suite/product-status: _graphql'
