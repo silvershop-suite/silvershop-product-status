@@ -164,7 +164,7 @@ class ProductStatusExtension extends Extension
     }
 
     /**
-     * The notify-me gate for silvershop/stock-alerts and the notifications layer to consume (v2 seam).
+     * The notify-me gate for silvershop-suite/stock-alerts and the notifications layer to consume (v2 seam).
      *
      * This module DRIVES the gate; the notification layer SENDS. v1 made-to-order stays orderable and
      * carries no notify, so this returns null today; v2's editable status list will return
