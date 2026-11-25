@@ -9,6 +9,12 @@ use SilverShop\Page\Product;
 use SilverStripe\Model\ArrayData;
 use SilverStripe\ORM\FieldType\DBDate;
 
+// silvershop-suite/api is optional: without it this class stays undeclared,
+// because a flush loads every class and would fail on the missing parent.
+if (!class_exists(ProductEnrichmentExtension::class)) {
+    return;
+}
+
 /**
  * Adds a `status` object to the serialised product when silvershop-suite/product-status is installed and the product
  * has a made-to-order / lead-time status; null for a plain in-stock product.
